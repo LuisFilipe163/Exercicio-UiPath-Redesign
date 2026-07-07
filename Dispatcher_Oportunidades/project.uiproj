@@ -1,0 +1,6 @@
+{
+  "Name": "Dispatcher_Oportunidades",
+  "ProjectType": "Process",
+  "Description": "Extrai oportunidades do site e envia para a fila do Orchestrator",
+  "MainFile": "Main.xaml"
+}

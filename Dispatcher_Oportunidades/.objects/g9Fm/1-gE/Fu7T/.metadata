@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Sales Opportunities",
+  "Type": "Screen",
+  "Id": "Fu7T_Uu29EecmB1Ki_F8Fg",
+  "Reference": "lLwyLqICN02ebfAMOnSLhQ/Fu7T_Uu29EecmB1Ki_F8Fg",
+  "ParentRef": "lLwyLqICN02ebfAMOnSLhQ/1-gElJ2DLk-RM_PMimV-bA",
+  "Created": "2026-07-06T23:58:39.2384619Z",
+  "Updated": "2026-07-06T23:58:39.2384619Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

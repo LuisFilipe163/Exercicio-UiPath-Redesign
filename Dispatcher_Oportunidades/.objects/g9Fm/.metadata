@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Sales Opportunities",
+  "Type": "App",
+  "Id": "g9FmOUxv50yrEOm6K98u6Q",
+  "Reference": "lLwyLqICN02ebfAMOnSLhQ/g9FmOUxv50yrEOm6K98u6Q",
+  "Created": "2026-07-06T23:58:39.1876574Z",
+  "Updated": "2026-07-06T23:58:39.1876574Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
