@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Enviar",
+  "Type": "Element",
+  "Id": "ZbabKV5QXUqOD2y4a84Ahg",
+  "Reference": "MOQg76_RfkeAklwAcHNc1Q/ZbabKV5QXUqOD2y4a84Ahg",
+  "ParentRef": "MOQg76_RfkeAklwAcHNc1Q/elD3sBfGr0OVp9T5pd3pMw",
+  "Created": "2026-07-07T13:05:01.8102963Z",
+  "Updated": "2026-07-07T13:05:01.8102963Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

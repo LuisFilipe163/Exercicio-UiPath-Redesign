@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT(2)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "SqBrlyesKk64V2AL5k3AzA",
+  "Reference": "MOQg76_RfkeAklwAcHNc1Q/SqBrlyesKk64V2AL5k3AzA",
+  "ParentRef": "MOQg76_RfkeAklwAcHNc1Q/elD3sBfGr0OVp9T5pd3pMw",
+  "Created": "2026-07-07T01:26:45.4513828Z",
+  "Updated": "2026-07-07T01:26:45.4513828Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

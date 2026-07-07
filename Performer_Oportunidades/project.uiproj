@@ -1,0 +1,6 @@
+{
+  "Name": "Performer_Oportunidades",
+  "ProjectType": "Process",
+  "Description": "Consome a fila, filtra USA/Germany e cadastra no Forms",
+  "MainFile": "Main.xaml"
+}
